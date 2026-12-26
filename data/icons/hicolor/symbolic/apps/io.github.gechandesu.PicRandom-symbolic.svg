@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg height="16" viewBox="0 0 16 16" width="16" xmlns="http://www.w3.org/2000/svg">
+    <g fill="#222222">
+        <!-- Photo frame with cutout for the die in the bottom-right corner -->
+        <path d="m 3 1 c -1.108 0 -2 0.892 -2 2 v 7 c 0 1.108 0.892 2 2 2 h 4 v -1.5 h -4 c -0.277 0 -0.5 -0.223 -0.5 -0.5 v -7 c 0 -0.277 0.223 -0.5 0.5 -0.5 h 8 c 0.277 0 0.5 0.223 0.5 0.5 v 4 h 1.5 v -4 c 0 -1.108 -0.892 -2 -2 -2 z"/>
+        <!-- Mountain silhouette and sun inside the photo -->
+        <path d="m 3.5 9.5 l 2.25 -3.25 l 1.25 1.55 v 1.7 z"/>
+        <circle cx="9.25" cy="4.75" r="1"/>
+        <!-- Die (7x7) with three diagonal pips cut out -->
+        <path d="m 9.5 8 c -0.831 0 -1.5 0.669 -1.5 1.5 v 4 c 0 0.831 0.669 1.5 1.5 1.5 h 4 c 0.831 0 1.5 -0.669 1.5 -1.5 v -4 c 0 -0.831 -0.669 -1.5 -1.5 -1.5 z m 0.25 1.05 a 0.7 0.7 0 1 0 0 1.4 a 0.7 0.7 0 1 0 0 -1.4 z m 1.75 1.75 a 0.7 0.7 0 1 0 0 1.4 a 0.7 0.7 0 1 0 0 -1.4 z m 1.75 1.75 a 0.7 0.7 0 1 0 0 1.4 a 0.7 0.7 0 1 0 0 -1.4 z" fill-rule="evenodd"/>
+    </g>
+</svg>

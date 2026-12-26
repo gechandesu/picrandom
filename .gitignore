@@ -1,0 +1,13 @@
+# Temporary files, cache and non-portable data
+.venv/
+__pycache__/
+.flatpak-builder/
+
+# Build artifacts
+dist/
+build/
+*.gresource
+*.pot
+
+# Other
+TODO

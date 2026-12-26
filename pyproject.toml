@@ -1,0 +1,36 @@
+[project]
+name = "picrandom"
+version = "0.1.0"
+description = "Slideshow of random images and videos"
+authors = [
+    {name = "gechandesu",email = "gechandev@gmail.com"}
+]
+license = "Unlicense"
+requires-python = ">=3.13"
+# PyGObject (gi) is provided by the system; the venv must be created with
+# --system-site-packages.
+dependencies = [
+]
+
+[project.scripts]
+picrandom = "picrandom.app:main"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+picrandom = ["*.gresource"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning:gi.*"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"

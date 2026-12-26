@@ -1,0 +1,6 @@
+# Files with translatable strings, relative to the project root.
+src/picrandom/app.py
+src/picrandom/media_view.py
+src/picrandom/preferences.py
+src/picrandom/shortcuts.py
+src/picrandom/window.py

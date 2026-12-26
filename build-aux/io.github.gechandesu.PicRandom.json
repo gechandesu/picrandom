@@ -1,0 +1,47 @@
+{
+  "id": "io.github.gechandesu.PicRandom",
+  "runtime": "org.gnome.Platform",
+  "runtime-version": "51",
+  "sdk": "org.gnome.Sdk",
+  "command": "picrandom",
+  "separate-locales": false,
+  "finish-args": [
+    "--share=ipc",
+    "--socket=fallback-x11",
+    "--socket=wayland",
+    "--device=dri",
+    "--socket=pulseaudio",
+    "--own-name=org.mpris.MediaPlayer2.PicRandom",
+    "--filesystem=host:ro"
+  ],
+  "modules": [
+    {
+      "name": "PicRandom",
+      "buildsystem": "simple",
+      "build-commands": [
+        "sh install-flatpak.sh"
+      ],
+      "sources": [
+        {
+          "type": "file",
+          "path": "install-flatpak.sh"
+        },
+        {
+          "type": "dir",
+          "path": "../src",
+          "dest": "src"
+        },
+        {
+          "type": "dir",
+          "path": "../data",
+          "dest": "data"
+        },
+        {
+          "type": "dir",
+          "path": "../po",
+          "dest": "po"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,463 @@
+# Russian translation for picrandom.
+# This file is distributed under the same license as the picrandom package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: picrandom\n"
+"Report-Msgid-Bugs-To: https://github.com/gechandesu/picrandom/issues\n"
+"POT-Creation-Date: 2026-12-25 20:10+0000\n"
+"PO-Revision-Date: 2026-12-24 13:48+0300\n"
+"Last-Translator: gechandesu\n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: src/picrandom/app.py:66
+msgid "[PATH…]"
+msgstr "[ПУТЬ…]"
+
+#: src/picrandom/app.py:69
+msgid ""
+"Open media files and directories as one playlist. It replaces the playlist "
+"of the current window unless a new window is requested."
+msgstr ""
+"Открыть медиафайлы и каталоги одним плейлистом. Он заменяет плейлист "
+"текущего окна, если не запрошено новое окно."
+
+#: src/picrandom/app.py:85
+msgid "Open a new window"
+msgstr "Открыть новое окно"
+
+#: src/picrandom/app.py:93
+msgid "Open each path in its own new window"
+msgstr "Открыть каждый путь в отдельном новом окне"
+
+#: src/picrandom/app.py:186
+#, python-brace-format
+msgid "picrandom: not a directory or supported media file: {path}"
+msgstr "picrandom: не каталог и не поддерживаемый медиафайл: {path}"
+
+#: src/picrandom/app.py:241
+msgid "Random slideshow of images, GIFs and videos"
+msgstr "Случайное слайд-шоу из изображений, GIF и видео"
+
+#: src/picrandom/app.py:246
+#, python-brace-format
+msgid ""
+"This application comes with absolutely no warranty. See the {license} for "
+"details."
+msgstr ""
+"Это приложение поставляется без каких-либо гарантий. Подробности смотрите в "
+"{license}."
+
+#: src/picrandom/media_view.py:138
+msgid "Previous"
+msgstr "Назад"
+
+#: src/picrandom/media_view.py:141
+msgid "Next"
+msgstr "Вперёд"
+
+#: src/picrandom/media_view.py:432
+msgid "Play / pause"
+msgstr "Воспроизведение / пауза"
+
+#: src/picrandom/media_view.py:468
+msgid "Volume"
+msgstr "Громкость"
+
+#: src/picrandom/media_view.py:501
+msgid "Open with…"
+msgstr "Открыть в приложении…"
+
+#: src/picrandom/media_view.py:502
+msgid "Open location"
+msgstr "Показать в папке"
+
+#: src/picrandom/media_view.py:503
+msgid "Copy path"
+msgstr "Копировать путь"
+
+#: src/picrandom/media_view.py:694
+#, python-brace-format
+msgid "Failed to open {name}"
+msgstr "Не удалось открыть {name}"
+
+#: src/picrandom/media_view.py:860
+msgid "Mute"
+msgstr "Выключить звук"
+
+#: src/picrandom/media_view.py:860
+msgid "Unmute"
+msgstr "Включить звук"
+
+#: src/picrandom/media_view.py:873
+msgid "Looping is disabled during the slideshow"
+msgstr "Во время слайд-шоу повтор отключён"
+
+#: src/picrandom/media_view.py:875
+msgid "Loop video: on"
+msgstr "Повтор видео: включён"
+
+#: src/picrandom/media_view.py:877
+msgid "Loop video: off"
+msgstr "Повтор видео: выключен"
+
+#: src/picrandom/media_view.py:919
+msgid "Pause"
+msgstr "Пауза"
+
+#: src/picrandom/media_view.py:919
+msgid "Play"
+msgstr "Воспроизвести"
+
+#: src/picrandom/preferences.py:25
+msgid "Next file"
+msgstr "Следующий файл"
+
+#: src/picrandom/preferences.py:26
+msgid "Previous file"
+msgstr "Предыдущий файл"
+
+#: src/picrandom/preferences.py:27 src/picrandom/window.py:225
+msgid "Shuffle queue"
+msgstr "Перемешать очередь"
+
+#: src/picrandom/preferences.py:28 src/picrandom/window.py:257
+#: src/picrandom/window.py:841
+msgid "Fullscreen"
+msgstr "Во весь экран"
+
+#: src/picrandom/preferences.py:29 src/picrandom/window.py:261
+msgid "Fill window"
+msgstr "Заполнить окно"
+
+#: src/picrandom/preferences.py:30
+msgid "Play / pause slideshow"
+msgstr "Запустить / остановить слайд-шоу"
+
+#: src/picrandom/preferences.py:31
+msgid "Play / pause video"
+msgstr "Воспроизвести / приостановить видео"
+
+#: src/picrandom/preferences.py:35
+msgid "Default"
+msgstr "Системная"
+
+#: src/picrandom/preferences.py:36
+msgid "Light"
+msgstr "Светлая"
+
+#: src/picrandom/preferences.py:37
+msgid "Dark"
+msgstr "Тёмная"
+
+#: src/picrandom/preferences.py:57 src/picrandom/shortcuts.py:21
+#: src/picrandom/window.py:246
+msgid "Preferences"
+msgstr "Параметры"
+
+#: src/picrandom/preferences.py:62
+msgid "Appearance"
+msgstr "Внешний вид"
+
+#: src/picrandom/preferences.py:66
+msgid "Color scheme"
+msgstr "Цветовая схема"
+
+#: src/picrandom/preferences.py:75
+msgid "Exclude patterns"
+msgstr "Шаблоны исключений"
+
+#: src/picrandom/preferences.py:77
+msgid ""
+"Files and folders to leave out, for example: *.gif, cache/, trips/**/*.png, "
+"~/Pictures/private"
+msgstr ""
+"Файлы и папки, которые нужно пропускать, например: *.gif, cache/, trips/**/"
+"*.png, ~/Pictures/private"
+
+#: src/picrandom/preferences.py:82
+msgid "Add pattern"
+msgstr "Добавить шаблон"
+
+#: src/picrandom/preferences.py:89 src/picrandom/shortcuts.py:34
+msgid "Navigation"
+msgstr "Навигация"
+
+#: src/picrandom/preferences.py:92
+msgid "Switch files with the mouse wheel"
+msgstr "Переключать файлы колесом мыши"
+
+#: src/picrandom/preferences.py:93
+msgid "If disabled, the mouse wheel zooms the current file"
+msgstr "Если выключено, колесо мыши меняет масштаб текущего файла"
+
+#: src/picrandom/preferences.py:100
+msgid "Remember last opened location"
+msgstr "Запоминать последнее расположение"
+
+#: src/picrandom/preferences.py:101
+msgid "Open the last used files or folder on launch"
+msgstr "Открывать последние использованные файлы или папку при запуске"
+
+#: src/picrandom/preferences.py:108
+msgid "Persist queue"
+msgstr "Сохранять очередь"
+
+#: src/picrandom/preferences.py:109
+msgid "Remember the queue order and position between launches"
+msgstr "Запоминать порядок очереди и позицию между запусками"
+
+#: src/picrandom/preferences.py:116 src/picrandom/shortcuts.py:35
+msgid "Slideshow"
+msgstr "Слайд-шоу"
+
+#: src/picrandom/preferences.py:127
+msgid "Slide duration, s"
+msgstr "Длительность слайда, с"
+
+#: src/picrandom/preferences.py:128
+msgid "Fractions of a second are allowed: 0.5 = 500 ms"
+msgstr "Допускаются доли секунды: 0,5 = 500 мс"
+
+#: src/picrandom/preferences.py:136
+msgid "Loop slideshow"
+msgstr "Зациклить слайд-шоу"
+
+#: src/picrandom/preferences.py:137
+msgid "If disabled, the slideshow stops at the end of the queue"
+msgstr "Если выключено, слайд-шоу остановится в конце очереди"
+
+#: src/picrandom/preferences.py:144
+msgid "Skip videos in slideshow"
+msgstr "Пропускать видео в слайд-шоу"
+
+#: src/picrandom/preferences.py:145
+msgid "Only images and GIFs are shown during the slideshow"
+msgstr "Во время слайд-шоу показываются только изображения и GIF"
+
+#: src/picrandom/preferences.py:152
+msgid "Skip animated images in slideshow"
+msgstr "Пропускать анимированные изображения в слайд-шоу"
+
+#: src/picrandom/preferences.py:153
+msgid "GIFs with a single frame are still shown"
+msgstr "GIF из одного кадра всё равно показываются"
+
+#: src/picrandom/preferences.py:160 src/picrandom/shortcuts.py:36
+msgid "Video"
+msgstr "Видео"
+
+#: src/picrandom/preferences.py:164
+msgid "Autoplay videos"
+msgstr "Автоматически воспроизводить видео"
+
+#: src/picrandom/preferences.py:165
+msgid "Videos always play during the slideshow"
+msgstr "Во время слайд-шоу видео воспроизводятся всегда"
+
+#: src/picrandom/preferences.py:172
+msgid "Loop video"
+msgstr "Повторять видео"
+
+#: src/picrandom/preferences.py:173
+msgid "Videos play once during the slideshow"
+msgstr "Во время слайд-шоу видео воспроизводится один раз"
+
+#: src/picrandom/preferences.py:180
+msgid "Play videos with sound"
+msgstr "Воспроизводить видео со звуком"
+
+#: src/picrandom/preferences.py:181
+msgid "Unmuting a video in the player lasts until the app is closed"
+msgstr "Включённый в плеере звук сохраняется до закрытия приложения"
+
+#: src/picrandom/preferences.py:188
+msgid "Play videos with sound during slideshow"
+msgstr "Воспроизводить видео со звуком во время слайд-шоу"
+
+#: src/picrandom/preferences.py:202
+msgid "Desktop integration"
+msgstr "Интеграция с рабочим столом"
+
+#: src/picrandom/preferences.py:206
+msgid "Media Controls (MPRIS)"
+msgstr "Управление медиа (MPRIS)"
+
+#: src/picrandom/preferences.py:207
+msgid "Play/pause starts and stops the slideshow; previous/next switch files"
+msgstr ""
+"Воспроизведение/пауза запускает и останавливает слайд-шоу; «назад» и "
+"«вперёд» переключают файлы"
+
+#: src/picrandom/preferences.py:215 src/picrandom/shortcuts.py:22
+msgid "Keyboard shortcuts"
+msgstr "Сочетания клавиш"
+
+#: src/picrandom/preferences.py:216
+msgid "Click “Change”, then press the new key. Esc cancels."
+msgstr "Нажмите «Изменить», затем новую клавишу. Esc — отмена."
+
+#: src/picrandom/preferences.py:218
+msgid "Reset"
+msgstr "Сбросить"
+
+#: src/picrandom/preferences.py:229 src/picrandom/preferences.py:359
+msgid "Change"
+msgstr "Изменить"
+
+#: src/picrandom/preferences.py:284
+msgid "Remove"
+msgstr "Удалить"
+
+#: src/picrandom/preferences.py:347
+msgid "Press a key…"
+msgstr "Нажмите клавишу…"
+
+#: src/picrandom/preferences.py:377
+#, python-brace-format
+msgid "Key is already assigned to: {action}"
+msgstr "Клавиша уже назначена: {action}"
+
+#: src/picrandom/shortcuts.py:16
+msgid "New window"
+msgstr "Новое окно"
+
+#: src/picrandom/shortcuts.py:17 src/picrandom/window.py:220
+#: src/picrandom/window.py:272 src/picrandom/window.py:348
+msgid "Open directory"
+msgstr "Открыть каталог"
+
+#: src/picrandom/shortcuts.py:18 src/picrandom/window.py:366
+msgid "Open files"
+msgstr "Открыть файлы"
+
+#: src/picrandom/shortcuts.py:19 src/picrandom/window.py:240
+msgid "Rescan files"
+msgstr "Пересканировать файлы"
+
+#: src/picrandom/shortcuts.py:20 src/picrandom/window.py:841
+msgid "Leave fullscreen"
+msgstr "Выйти из полноэкранного режима"
+
+#: src/picrandom/shortcuts.py:23
+msgid "Quit"
+msgstr "Выйти"
+
+#: src/picrandom/shortcuts.py:27
+msgid "Zoom in"
+msgstr "Увеличить"
+
+#: src/picrandom/shortcuts.py:28
+msgid "Zoom out"
+msgstr "Уменьшить"
+
+#: src/picrandom/shortcuts.py:29
+msgid "Reset zoom"
+msgstr "Сбросить масштаб"
+
+#: src/picrandom/shortcuts.py:55
+msgid "Zoom"
+msgstr "Масштаб"
+
+#: src/picrandom/shortcuts.py:60
+msgid "Window"
+msgstr "Окно"
+
+#: src/picrandom/window.py:230 src/picrandom/window.py:623
+msgid "Start slideshow"
+msgstr "Запустить слайд-шоу"
+
+#: src/picrandom/window.py:235
+msgid "New Window"
+msgstr "Новое окно"
+
+#: src/picrandom/window.py:238
+msgid "Open directory…"
+msgstr "Открыть каталог…"
+
+#: src/picrandom/window.py:239
+msgid "Open files…"
+msgstr "Открыть файлы…"
+
+#: src/picrandom/window.py:243
+msgid "Flush queue"
+msgstr "Очистить очередь"
+
+#: src/picrandom/window.py:247
+msgid "Keyboard Shortcuts"
+msgstr "Сочетания клавиш"
+
+#: src/picrandom/window.py:248
+msgid "About PicRandom"
+msgstr "О приложении PicRandom"
+
+#: src/picrandom/window.py:252
+msgid "Main menu"
+msgstr "Главное меню"
+
+#: src/picrandom/window.py:269 src/picrandom/window.py:512
+msgid "Choose a directory"
+msgstr "Выберите каталог"
+
+#: src/picrandom/window.py:270 src/picrandom/window.py:512
+msgid "Open a folder with images, GIFs and videos"
+msgstr "Откройте папку с изображениями, GIF и видео"
+
+#: src/picrandom/window.py:371
+msgid "Images, GIFs and videos"
+msgstr "Изображения, GIF и видео"
+
+#: src/picrandom/window.py:427
+msgid "Scanning…"
+msgstr "Сканирование…"
+
+#: src/picrandom/window.py:430
+msgid "Reading the selected files and folders"
+msgstr "Чтение выбранных файлов и папок"
+
+#: src/picrandom/window.py:500
+msgid "Media queue refreshed"
+msgstr "Очередь обновлена"
+
+#: src/picrandom/window.py:508
+msgid "Queue flushed"
+msgstr "Очередь очищена"
+
+#: src/picrandom/window.py:517
+#, python-brace-format
+msgid "No images or videos found in {directory}"
+msgstr "В каталоге {directory} нет изображений и видео"
+
+#: src/picrandom/window.py:521
+msgid "No images or videos found in the selected files and folders"
+msgstr "В выбранных файлах и папках нет изображений и видео"
+
+#: src/picrandom/window.py:522
+msgid "No media files"
+msgstr "Нет медиафайлов"
+
+#: src/picrandom/window.py:620
+msgid "Stop slideshow"
+msgstr "Остановить слайд-шоу"
+
+#: src/picrandom/window.py:642
+msgid "The slideshow settings skip every file in the queue"
+msgstr "Настройки слайд-шоу пропускают все файлы в очереди"
+
+#: src/picrandom/window.py:768
+msgid "Could not open the file"
+msgstr "Не удалось открыть файл"
+
+#: src/picrandom/window.py:781
+msgid "Could not open the location"
+msgstr "Не удалось показать расположение"
+
+#: src/picrandom/window.py:792
+msgid "Path copied to clipboard"
+msgstr "Путь скопирован в буфер обмена"

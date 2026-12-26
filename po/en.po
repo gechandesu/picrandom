@@ -1,0 +1,462 @@
+# English translations for picrandom package.
+# Copyright (C) 2026 gechandesu
+# This file is distributed under the same license as the picrandom package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: picrandom\n"
+"Report-Msgid-Bugs-To: https://github.com/gechandesu/picrandom/issues\n"
+"POT-Creation-Date: 2026-12-25 20:10+0000\n"
+"PO-Revision-Date: 2026-12-24 13:48+0300\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/picrandom/app.py:66
+msgid "[PATH…]"
+msgstr "[PATH…]"
+
+#: src/picrandom/app.py:69
+msgid ""
+"Open media files and directories as one playlist. It replaces the playlist "
+"of the current window unless a new window is requested."
+msgstr ""
+"Open media files and directories as one playlist. It replaces the playlist "
+"of the current window unless a new window is requested."
+
+#: src/picrandom/app.py:85
+msgid "Open a new window"
+msgstr "Open a new window"
+
+#: src/picrandom/app.py:93
+msgid "Open each path in its own new window"
+msgstr "Open each path in its own new window"
+
+#: src/picrandom/app.py:186
+#, python-brace-format
+msgid "picrandom: not a directory or supported media file: {path}"
+msgstr "picrandom: not a directory or supported media file: {path}"
+
+#: src/picrandom/app.py:241
+msgid "Random slideshow of images, GIFs and videos"
+msgstr "Random slideshow of images, GIFs and videos"
+
+#: src/picrandom/app.py:246
+#, python-brace-format
+msgid ""
+"This application comes with absolutely no warranty. See the {license} for "
+"details."
+msgstr ""
+"This application comes with absolutely no warranty. See the {license} for "
+"details."
+
+#: src/picrandom/media_view.py:138
+msgid "Previous"
+msgstr "Previous"
+
+#: src/picrandom/media_view.py:141
+msgid "Next"
+msgstr "Next"
+
+#: src/picrandom/media_view.py:432
+msgid "Play / pause"
+msgstr "Play / pause"
+
+#: src/picrandom/media_view.py:468
+msgid "Volume"
+msgstr "Volume"
+
+#: src/picrandom/media_view.py:501
+msgid "Open with…"
+msgstr "Open with…"
+
+#: src/picrandom/media_view.py:502
+msgid "Open location"
+msgstr "Open location"
+
+#: src/picrandom/media_view.py:503
+msgid "Copy path"
+msgstr "Copy path"
+
+#: src/picrandom/media_view.py:694
+#, python-brace-format
+msgid "Failed to open {name}"
+msgstr "Failed to open {name}"
+
+#: src/picrandom/media_view.py:860
+msgid "Mute"
+msgstr "Mute"
+
+#: src/picrandom/media_view.py:860
+msgid "Unmute"
+msgstr "Unmute"
+
+#: src/picrandom/media_view.py:873
+msgid "Looping is disabled during the slideshow"
+msgstr "Looping is disabled during the slideshow"
+
+#: src/picrandom/media_view.py:875
+msgid "Loop video: on"
+msgstr "Loop video: on"
+
+#: src/picrandom/media_view.py:877
+msgid "Loop video: off"
+msgstr "Loop video: off"
+
+#: src/picrandom/media_view.py:919
+msgid "Pause"
+msgstr "Pause"
+
+#: src/picrandom/media_view.py:919
+msgid "Play"
+msgstr "Play"
+
+#: src/picrandom/preferences.py:25
+msgid "Next file"
+msgstr "Next file"
+
+#: src/picrandom/preferences.py:26
+msgid "Previous file"
+msgstr "Previous file"
+
+#: src/picrandom/preferences.py:27 src/picrandom/window.py:225
+msgid "Shuffle queue"
+msgstr "Shuffle queue"
+
+#: src/picrandom/preferences.py:28 src/picrandom/window.py:257
+#: src/picrandom/window.py:841
+msgid "Fullscreen"
+msgstr "Fullscreen"
+
+#: src/picrandom/preferences.py:29 src/picrandom/window.py:261
+msgid "Fill window"
+msgstr "Fill window"
+
+#: src/picrandom/preferences.py:30
+msgid "Play / pause slideshow"
+msgstr "Play / pause slideshow"
+
+#: src/picrandom/preferences.py:31
+msgid "Play / pause video"
+msgstr "Play / pause video"
+
+#: src/picrandom/preferences.py:35
+msgid "Default"
+msgstr "Default"
+
+#: src/picrandom/preferences.py:36
+msgid "Light"
+msgstr "Light"
+
+#: src/picrandom/preferences.py:37
+msgid "Dark"
+msgstr "Dark"
+
+#: src/picrandom/preferences.py:57 src/picrandom/shortcuts.py:21
+#: src/picrandom/window.py:246
+msgid "Preferences"
+msgstr "Preferences"
+
+#: src/picrandom/preferences.py:62
+msgid "Appearance"
+msgstr "Appearance"
+
+#: src/picrandom/preferences.py:66
+msgid "Color scheme"
+msgstr "Color scheme"
+
+#: src/picrandom/preferences.py:75
+msgid "Exclude patterns"
+msgstr "Exclude patterns"
+
+#: src/picrandom/preferences.py:77
+msgid ""
+"Files and folders to leave out, for example: *.gif, cache/, trips/**/*.png, "
+"~/Pictures/private"
+msgstr ""
+"Files and folders to leave out, for example: *.gif, cache/, trips/**/*.png, "
+"~/Pictures/private"
+
+#: src/picrandom/preferences.py:82
+msgid "Add pattern"
+msgstr "Add pattern"
+
+#: src/picrandom/preferences.py:89 src/picrandom/shortcuts.py:34
+msgid "Navigation"
+msgstr "Navigation"
+
+#: src/picrandom/preferences.py:92
+msgid "Switch files with the mouse wheel"
+msgstr "Switch files with the mouse wheel"
+
+#: src/picrandom/preferences.py:93
+msgid "If disabled, the mouse wheel zooms the current file"
+msgstr "If disabled, the mouse wheel zooms the current file"
+
+#: src/picrandom/preferences.py:100
+msgid "Remember last opened location"
+msgstr "Remember last opened location"
+
+#: src/picrandom/preferences.py:101
+msgid "Open the last used files or folder on launch"
+msgstr "Open the last used files or folder on launch"
+
+#: src/picrandom/preferences.py:108
+msgid "Persist queue"
+msgstr "Persist queue"
+
+#: src/picrandom/preferences.py:109
+msgid "Remember the queue order and position between launches"
+msgstr "Remember the queue order and position between launches"
+
+#: src/picrandom/preferences.py:116 src/picrandom/shortcuts.py:35
+msgid "Slideshow"
+msgstr "Slideshow"
+
+#: src/picrandom/preferences.py:127
+msgid "Slide duration, s"
+msgstr "Slide duration, s"
+
+#: src/picrandom/preferences.py:128
+msgid "Fractions of a second are allowed: 0.5 = 500 ms"
+msgstr "Fractions of a second are allowed: 0.5 = 500 ms"
+
+#: src/picrandom/preferences.py:136
+msgid "Loop slideshow"
+msgstr "Loop slideshow"
+
+#: src/picrandom/preferences.py:137
+msgid "If disabled, the slideshow stops at the end of the queue"
+msgstr "If disabled, the slideshow stops at the end of the queue"
+
+#: src/picrandom/preferences.py:144
+msgid "Skip videos in slideshow"
+msgstr "Skip videos in slideshow"
+
+#: src/picrandom/preferences.py:145
+msgid "Only images and GIFs are shown during the slideshow"
+msgstr "Only images and GIFs are shown during the slideshow"
+
+#: src/picrandom/preferences.py:152
+msgid "Skip animated images in slideshow"
+msgstr "Skip animated images in slideshow"
+
+#: src/picrandom/preferences.py:153
+msgid "GIFs with a single frame are still shown"
+msgstr "GIFs with a single frame are still shown"
+
+#: src/picrandom/preferences.py:160 src/picrandom/shortcuts.py:36
+msgid "Video"
+msgstr "Video"
+
+#: src/picrandom/preferences.py:164
+msgid "Autoplay videos"
+msgstr "Autoplay videos"
+
+#: src/picrandom/preferences.py:165
+msgid "Videos always play during the slideshow"
+msgstr "Videos always play during the slideshow"
+
+#: src/picrandom/preferences.py:172
+msgid "Loop video"
+msgstr "Loop video"
+
+#: src/picrandom/preferences.py:173
+msgid "Videos play once during the slideshow"
+msgstr "Videos play once during the slideshow"
+
+#: src/picrandom/preferences.py:180
+msgid "Play videos with sound"
+msgstr "Play videos with sound"
+
+#: src/picrandom/preferences.py:181
+msgid "Unmuting a video in the player lasts until the app is closed"
+msgstr "Unmuting a video in the player lasts until the app is closed"
+
+#: src/picrandom/preferences.py:188
+msgid "Play videos with sound during slideshow"
+msgstr "Play videos with sound during slideshow"
+
+#: src/picrandom/preferences.py:202
+msgid "Desktop integration"
+msgstr "Desktop integration"
+
+#: src/picrandom/preferences.py:206
+msgid "Media Controls (MPRIS)"
+msgstr "Media Controls (MPRIS)"
+
+#: src/picrandom/preferences.py:207
+msgid "Play/pause starts and stops the slideshow; previous/next switch files"
+msgstr "Play/pause starts and stops the slideshow; previous/next switch files"
+
+#: src/picrandom/preferences.py:215 src/picrandom/shortcuts.py:22
+msgid "Keyboard shortcuts"
+msgstr "Keyboard shortcuts"
+
+#: src/picrandom/preferences.py:216
+msgid "Click “Change”, then press the new key. Esc cancels."
+msgstr "Click “Change”, then press the new key. Esc cancels."
+
+#: src/picrandom/preferences.py:218
+msgid "Reset"
+msgstr "Reset"
+
+#: src/picrandom/preferences.py:229 src/picrandom/preferences.py:359
+msgid "Change"
+msgstr "Change"
+
+#: src/picrandom/preferences.py:284
+msgid "Remove"
+msgstr "Remove"
+
+#: src/picrandom/preferences.py:347
+msgid "Press a key…"
+msgstr "Press a key…"
+
+#: src/picrandom/preferences.py:377
+#, python-brace-format
+msgid "Key is already assigned to: {action}"
+msgstr "Key is already assigned to: {action}"
+
+#: src/picrandom/shortcuts.py:16
+msgid "New window"
+msgstr "New window"
+
+#: src/picrandom/shortcuts.py:17 src/picrandom/window.py:220
+#: src/picrandom/window.py:272 src/picrandom/window.py:348
+msgid "Open directory"
+msgstr "Open directory"
+
+#: src/picrandom/shortcuts.py:18 src/picrandom/window.py:366
+msgid "Open files"
+msgstr "Open files"
+
+#: src/picrandom/shortcuts.py:19 src/picrandom/window.py:240
+msgid "Rescan files"
+msgstr "Rescan files"
+
+#: src/picrandom/shortcuts.py:20 src/picrandom/window.py:841
+msgid "Leave fullscreen"
+msgstr "Leave fullscreen"
+
+#: src/picrandom/shortcuts.py:23
+msgid "Quit"
+msgstr "Quit"
+
+#: src/picrandom/shortcuts.py:27
+msgid "Zoom in"
+msgstr "Zoom in"
+
+#: src/picrandom/shortcuts.py:28
+msgid "Zoom out"
+msgstr "Zoom out"
+
+#: src/picrandom/shortcuts.py:29
+msgid "Reset zoom"
+msgstr "Reset zoom"
+
+#: src/picrandom/shortcuts.py:55
+msgid "Zoom"
+msgstr "Zoom"
+
+#: src/picrandom/shortcuts.py:60
+msgid "Window"
+msgstr "Window"
+
+#: src/picrandom/window.py:230 src/picrandom/window.py:623
+msgid "Start slideshow"
+msgstr "Start slideshow"
+
+#: src/picrandom/window.py:235
+msgid "New Window"
+msgstr "New Window"
+
+#: src/picrandom/window.py:238
+msgid "Open directory…"
+msgstr "Open directory…"
+
+#: src/picrandom/window.py:239
+msgid "Open files…"
+msgstr "Open files…"
+
+#: src/picrandom/window.py:243
+msgid "Flush queue"
+msgstr "Flush queue"
+
+#: src/picrandom/window.py:247
+msgid "Keyboard Shortcuts"
+msgstr "Keyboard Shortcuts"
+
+#: src/picrandom/window.py:248
+msgid "About PicRandom"
+msgstr "About PicRandom"
+
+#: src/picrandom/window.py:252
+msgid "Main menu"
+msgstr "Main menu"
+
+#: src/picrandom/window.py:269 src/picrandom/window.py:512
+msgid "Choose a directory"
+msgstr "Choose a directory"
+
+#: src/picrandom/window.py:270 src/picrandom/window.py:512
+msgid "Open a folder with images, GIFs and videos"
+msgstr "Open a folder with images, GIFs and videos"
+
+#: src/picrandom/window.py:371
+msgid "Images, GIFs and videos"
+msgstr "Images, GIFs and videos"
+
+#: src/picrandom/window.py:427
+msgid "Scanning…"
+msgstr "Scanning…"
+
+#: src/picrandom/window.py:430
+msgid "Reading the selected files and folders"
+msgstr "Reading the selected files and folders"
+
+#: src/picrandom/window.py:500
+msgid "Media queue refreshed"
+msgstr "Media queue refreshed"
+
+#: src/picrandom/window.py:508
+msgid "Queue flushed"
+msgstr "Queue flushed"
+
+#: src/picrandom/window.py:517
+#, python-brace-format
+msgid "No images or videos found in {directory}"
+msgstr "No images or videos found in {directory}"
+
+#: src/picrandom/window.py:521
+msgid "No images or videos found in the selected files and folders"
+msgstr "No images or videos found in the selected files and folders"
+
+#: src/picrandom/window.py:522
+msgid "No media files"
+msgstr "No media files"
+
+#: src/picrandom/window.py:620
+msgid "Stop slideshow"
+msgstr "Stop slideshow"
+
+#: src/picrandom/window.py:642
+msgid "The slideshow settings skip every file in the queue"
+msgstr "The slideshow settings skip every file in the queue"
+
+#: src/picrandom/window.py:768
+msgid "Could not open the file"
+msgstr "Could not open the file"
+
+#: src/picrandom/window.py:781
+msgid "Could not open the location"
+msgstr "Could not open the location"
+
+#: src/picrandom/window.py:792
+msgid "Path copied to clipboard"
+msgstr "Path copied to clipboard"

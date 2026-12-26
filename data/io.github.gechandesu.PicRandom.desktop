@@ -1,0 +1,20 @@
+[Desktop Entry]
+Type=Application
+Name=PicRandom
+Comment=Random slideshow of images, GIFs and videos
+Comment[ru]=Случайное слайд-шоу из изображений, GIF и видео
+Exec=picrandom %F
+Icon=io.github.gechandesu.PicRandom
+Terminal=false
+Keywords=slideshow;random;images;pictures;gif;video;viewer;
+Keywords[ru]=слайд-шоу;случайный;изображения;картинки;gif;видео;просмотр;
+Categories=GTK;GNOME;Graphics;Viewer;AudioVideo;
+MimeType=inode/directory;image/jpeg;image/png;image/webp;image/bmp;image/tiff;image/avif;image/svg+xml;image/gif;video/mp4;video/x-matroska;video/webm;video/quicktime;video/vnd.avi;video/x-msvideo;video/x-m4v;video/mpeg;video/ogg;
+StartupNotify=true
+StartupWMClass=io.github.gechandesu.PicRandom
+Actions=new-window;
+
+[Desktop Action new-window]
+Name=New Window
+Name[ru]=Новое окно
+Exec=picrandom --new-window
